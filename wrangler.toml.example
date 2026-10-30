@@ -1,0 +1,19 @@
+# Copy to wrangler.toml and fill in your own values. wrangler.toml is git-ignored.
+name = "paidtosort"
+pages_build_output_dir = "site"
+compatibility_date = "2024-09-23"
+
+[[d1_databases]]
+binding = "ALPHA2_DB"
+database_name = "paidtosort"
+database_id = "<YOUR_D1_DATABASE_ID>"
+
+[[kv_namespaces]]
+binding = "ALPHA2_IMG"
+id = "<YOUR_KV_NAMESPACE_ID>"
+
+# Secrets are NOT set here. Locally put them in .dev.vars (git-ignored):
+#   ALPHA2_SECRET=<long random string used to sign sign-in cookies>
+#   PAY_IMPORT_KEY=<optional; enables /alpha2/api/import/* for bulk loading>
+#   IDENTIFY_MOCK=1   (optional; fake identification results, no external call)
+# In production: npx wrangler pages secret put ALPHA2_SECRET

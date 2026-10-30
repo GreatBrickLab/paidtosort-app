@@ -1,0 +1,17 @@
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+wrangler.toml
+*.sqlite
+*.sqlite3
+*.db
+backup/
+backups/
+*.bak
+*.tgz
+__pycache__/
+*.pyc
+.DS_Store

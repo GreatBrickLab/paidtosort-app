@@ -1,0 +1,12 @@
+/alpha2/*
+  X-Robots-Tag: noindex, nofollow
+/alpha2
+  X-Robots-Tag: noindex, nofollow
+/alpha2/vendor/*
+  Cache-Control: public, max-age=31536000, immutable
+/alpha2/3d/*
+  Cache-Control: public, max-age=604800
+/alpha2/models/*
+  Cache-Control: public, max-age=31536000, immutable
+/alpha2/data/*
+  Cache-Control: public, max-age=86400

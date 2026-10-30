@@ -1,0 +1,18 @@
+name: Feature request
+description: Suggest an idea for Paid to Sort
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: What problem are you trying to solve?, description: Describe the sorting or workflow problem.}
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes: {label: Your idea}
+    validations: {required: true}
+  - type: textarea
+    id: alternatives
+    attributes: {label: Alternatives you considered}
+  - type: textarea
+    id: context
+    attributes: {label: Anything else, description: Mockups, examples, how your shop sorts today.}

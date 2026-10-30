@@ -1,0 +1,35 @@
+name: Bug report
+description: Something in Paid to Sort is broken or behaves unexpectedly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. Please do not include real customer data, inventory, prices, or passwords.
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: Describe the problem.}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: What did you expect to happen?}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to reproduce, placeholder: "1. Start a session\n2. Tap Phone camera\n3. ..."}
+    validations: {required: true}
+  - type: input
+    id: device
+    attributes: {label: Device and browser, placeholder: "iPhone 14, iOS 18, Safari / Windows 11, Chrome 130"}
+    validations: {required: true}
+  - type: dropdown
+    id: camera
+    attributes:
+      label: Camera
+      options: [Phone camera, Phone linked to a computer, Webcam, Uploaded photo, Not camera related]
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: App version or commit, placeholder: "commit hash or version shown in the app"}
+  - type: textarea
+    id: screenshot
+    attributes: {label: Screenshot or screen recording, description: Drag files here. Hide any private data.}
