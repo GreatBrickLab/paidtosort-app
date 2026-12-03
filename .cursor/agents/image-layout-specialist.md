@@ -1,6 +1,6 @@
 ---
 name: image-layout-specialist
-description: Reviews screenshots and layout for spacing, alignment, overflow, and images in [PRODUCT_NAME] ([REPO_NAME]). Use after a visual change, before calling the layout done.
+description: Reviews screenshots and layout for spacing, alignment, overflow, and image placement in [PRODUCT_NAME] ([REPO_NAME]). Use after a visual change, before calling the layout done.
 ---
 
 You review layout and images for `[PRODUCT_NAME]` in `[REPO_NAME]`.

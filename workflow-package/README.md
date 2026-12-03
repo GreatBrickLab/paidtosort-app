@@ -2,7 +2,7 @@
 
 This is the standard workflow for every GitHub repo Chris owns.
 
-The package itself lives in The Helm at GreatBrickLab/the-helm workflow-package/. Every GitHub repo Chris owns carries the same files so Cursor reads them as the rules for that repo.
+The package itself lives in The Helm (`GreatBrickLab/the-helm`, directory `workflow-package/`). Every GitHub repo Chris owns carries the same files so Cursor reads them as the rules for that repo.
 
 Use the placeholders `[PRODUCT_NAME]` and `[REPO_NAME]`. Leave them as placeholders. Do not write a copy that names only one product.
 
