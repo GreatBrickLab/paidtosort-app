@@ -2,8 +2,6 @@ WORKFLOW HANDOFF
 
 This is the standard workflow for every GitHub repo Chris owns.
 
-Carry this same package in every GitHub repo Chris owns.
-
 Product: [PRODUCT_NAME]
 Repository: [REPO_NAME]
 
@@ -14,7 +12,7 @@ The package itself lives in The Helm.
   Repository: GreatBrickLab/the-helm
   Path: workflow-package/
 
-The Helm copy is the master template. When the workflow changes, update the package in The Helm, then copy the same files into the product repo. Leave [PRODUCT_NAME] and [REPO_NAME] as placeholders in every copy.
+Carry this same package in every GitHub repo Chris owns. These files are the rules for the repo you are in. Leave [PRODUCT_NAME] and [REPO_NAME] as placeholders in every copy.
 
 Each repo carries this package and these Cursor rules:
 
